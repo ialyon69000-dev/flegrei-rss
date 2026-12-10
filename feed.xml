@@ -1,17 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Campi Flegrei - GOSSIP</title><link>https://terremoti.ov.ingv.it/gossip/flegrei/2026/</link><description>Flux RSS automatique des séismes des Campi Flegrei</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Wed, 09 Dec 2026 22:08:23 +0000</lastBuildDate><item><title>Séisme - 2026/12/05 11:42:06</title><link>https://terremoti.ov.ingv.it/gossip/flegrei/2026/event_55775.html</link><description>
-Date : 2026/12/05 11:42:06
-
-Latitude : 40.796833
-Longitude : 14.136667
-Profondeur : 1.02 km
-</description><guid isPermaLink="false">55775</guid><pubDate>Sat, 05 Dec 2026 11:42:06 +0000</pubDate></item><item><title>Séisme - 2026/12/05 13:11:25</title><link>https://terremoti.ov.ingv.it/gossip/flegrei/2026/event_55776.html</link><description>
-Date : 2026/12/05 13:11:25
-
-Latitude : 40.515167
-Longitude : 14.233667
-Profondeur : 2.03 km
-</description><guid isPermaLink="false">55776</guid><pubDate>Sat, 05 Dec 2026 13:11:25 +0000</pubDate></item><item><title>Séisme - 2026/12/05 13:48:01</title><link>https://terremoti.ov.ingv.it/gossip/flegrei/2026/event_55777.html</link><description>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Campi Flegrei - GOSSIP</title><link>https://terremoti.ov.ingv.it/gossip/flegrei/2026/</link><description>Flux RSS automatique des séismes des Campi Flegrei</description><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>fr</language><lastBuildDate>Thu, 10 Dec 2026 10:24:18 +0000</lastBuildDate><item><title>Séisme - 2026/12/05 13:48:01</title><link>https://terremoti.ov.ingv.it/gossip/flegrei/2026/event_55777.html</link><description>
 Date : 2026/12/05 13:48:01
 
 Latitude : 40.807667
@@ -485,13 +473,7 @@ Date : 2026/12/09 00:09:03
 Latitude : 40.841667
 Longitude : 14.120667
 Profondeur : 3.73 km
-</description><guid isPermaLink="false">55879</guid><pubDate>Wed, 09 Dec 2026 00:09:03 +0000</pubDate></item><item><title>Séisme - 2026/12/09 00:09:03</title><link>https://terremoti.ov.ingv.it/gossip/flegrei/2026/event_55872.html</link><description>
-Date : 2026/12/09 00:09:03
-
-Latitude : 40.838667
-Longitude : 14.175167
-Profondeur : 1 km
-</description><guid isPermaLink="false">55872</guid><pubDate>Wed, 09 Dec 2026 00:09:03 +0000</pubDate></item><item><title>Séisme - 2026/12/09 00:09:58</title><link>https://terremoti.ov.ingv.it/gossip/flegrei/2026/event_55873.html</link><description>
+</description><guid isPermaLink="false">55879</guid><pubDate>Wed, 09 Dec 2026 00:09:03 +0000</pubDate></item><item><title>Séisme - 2026/12/09 00:09:58</title><link>https://terremoti.ov.ingv.it/gossip/flegrei/2026/event_55873.html</link><description>
 Date : 2026/12/09 00:09:58
 
 Latitude : 40.838833
@@ -599,4 +581,22 @@ Date : 2026/12/09 19:48:44
 Latitude : 40.791
 Longitude : 14.101333
 Profondeur : 0.32 km
-</description><guid isPermaLink="false">55906</guid><pubDate>Wed, 09 Dec 2026 19:48:44 +0000</pubDate></item></channel></rss>
+</description><guid isPermaLink="false">55906</guid><pubDate>Wed, 09 Dec 2026 19:48:44 +0000</pubDate></item><item><title>Séisme - 2026/12/10 00:25:29</title><link>https://terremoti.ov.ingv.it/gossip/flegrei/2026/event_55908.html</link><description>
+Date : 2026/12/10 00:25:29
+
+Latitude : 40.5774
+Longitude : 14.2222
+Profondeur : 7.75 km
+</description><guid isPermaLink="false">55908</guid><pubDate>Thu, 10 Dec 2026 00:25:29 +0000</pubDate></item><item><title>Séisme - 2026/12/10 01:16:53</title><link>https://terremoti.ov.ingv.it/gossip/flegrei/2026/event_55909.html</link><description>
+Date : 2026/12/10 01:16:53
+
+Latitude : 40.796833
+Longitude : 14.1795
+Profondeur : 1 km
+</description><guid isPermaLink="false">55909</guid><pubDate>Thu, 10 Dec 2026 01:16:53 +0000</pubDate></item><item><title>Séisme - 2026/12/10 03:06:22</title><link>https://terremoti.ov.ingv.it/gossip/flegrei/2026/event_55910.html</link><description>
+Date : 2026/12/10 03:06:22
+
+Latitude : 40.775333
+Longitude : 14.186833
+Profondeur : 1 km
+</description><guid isPermaLink="false">55910</guid><pubDate>Thu, 10 Dec 2026 03:06:22 +0000</pubDate></item></channel></rss>
